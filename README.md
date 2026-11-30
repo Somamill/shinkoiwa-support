@@ -1,5 +1,11 @@
 # Shinkoiwa Sardistic — Support
 
+Support and privacy for Shinkoiwa Sardistic, an independent neon night-watch game.
+
+[App Store](https://apps.apple.com/app/id6835122148) · [Deutsch](SUPPORT.de.md) · [日本語](SUPPORT.ja.md)
+
+**Documentation:** English · [日本語](OVERVIEW.ja.md) · [Deutsch](OVERVIEW.de.md)
+
 [![App Store: Open](https://img.shields.io/badge/App%20Store-Open-26374D?style=for-the-badge&logo=github&logoColor=white)](https://apps.apple.com/app/id6835122148) [![Reddit: Max on dot.](https://img.shields.io/badge/Reddit-Max%20on%20dot.-AD3000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/dot-app/)
 
 [App Store](https://apps.apple.com/app/id6835122148) | [Max on Reddit](https://www.reddit.com/user/dot-app/) | [Contact](#contact)
