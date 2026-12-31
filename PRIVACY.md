@@ -16,7 +16,7 @@ Cloud progression includes collection ownership, forge ranks, research, shards a
 
 ## Support
 
-Opening a support link connects your browser to GitHub under its privacy policy. Public issues are visible to others; do not include sensitive information. Voluntarily posted information is used to respond to the request. [Contact the project](https://github.com/Somamill/shinkoiwa-support/issues/new) for privacy questions.
+Opening a public support issue connects your browser to GitHub under its privacy policy. Public issues are visible to others; do not include sensitive information. Voluntarily posted information is used to respond to the request. For privacy questions, [email Max](mailto:max@miller-max.com). For general support, [open a public issue](https://github.com/Somamill/shinkoiwa-support/issues/new).
 
 ## Audience and updates
 
