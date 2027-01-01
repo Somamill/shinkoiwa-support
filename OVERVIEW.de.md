@@ -4,4 +4,4 @@
 
 Support für Shinkoiwa Sardistic, ein unabhängiges Spiel auf nächtlicher Patrouille. Eine deutschsprachige Hilfe ist verfügbar.
 
-[Ausführliche Hinweise auf Englisch](README.md) · [Kontakt](mailto:max@miller-max.com)
+[Hilfe auf Deutsch](SUPPORT.de.md) · [Datenschutz (Englisch)](PRIVACY.md) · [Ausführliche Hinweise auf Englisch](README.md) · [Kontakt](mailto:max@miller-max.com)
